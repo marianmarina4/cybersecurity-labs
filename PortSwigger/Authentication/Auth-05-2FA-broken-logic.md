@@ -6,11 +6,11 @@ Explotar fallo en la lógica de implementación de la autenticación de dos fact
 
 ## Solución
 
-1. Logueé con mi usuario `wiener`.\
+1. Logueé con mi usuario `wiener` y capturé la petición de login.\
    <img width="607" height="371" alt="image" src="https://github.com/user-attachments/assets/84fcfd45-8011-4f28-87d2-eb7512cb6af1" />
 
 
-2. Capturé la petición de login de mi usuario y cambié el parametro `verify` para generar un código 2FA para el usuario víctima `carlos`.\
+2. Cambié el parametro `verify` para generar un código 2FA para el usuario víctima `carlos`.\
    <img width="601" height="258" alt="image" src="https://github.com/user-attachments/assets/e8227f04-447d-412a-ab17-e9decb11079e" />
    <img width="443" height="15" alt="image" src="https://github.com/user-attachments/assets/04066bf2-7669-431f-959b-5d7ea483d7b2" />
 
